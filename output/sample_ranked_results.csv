@@ -1,0 +1,7 @@
+ticker,company,market_cap_eur_m,roe_pct,pe,ev_ebitda,ev_ebit,net_debt_to_market_cap,return_1y_pct,discrepancy_score,final_rank
+SAF1R,SAF Tehnika,88,21.43,9.78,6.0,7.09,-0.11,25,56.39,1
+APG1L,Apranga,160,20.62,8.0,5.17,6.25,-0.06,12,56.27,2
+LHV1T,LHV Group,1080,16.67,7.71,5.17,5.82,-0.02,31,55.63,3
+SFG1T,Silvano Fashion Group,39,23.4,3.55,-0.07,-0.08,-1.03,-3,50.0,4
+IGN1L,Ignitis Group,1500,13.57,5.26,4.72,6.41,0.67,9,41.96,5
+TAL1T,Tallink Grupp,620,5.92,14.76,6.44,11.34,0.23,18,10.34,6

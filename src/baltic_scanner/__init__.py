@@ -1,0 +1,1 @@
+"""Baltic equity scanner package."""

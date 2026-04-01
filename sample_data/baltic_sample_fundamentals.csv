@@ -1,0 +1,7 @@
+ticker,company,market_cap_eur_m,net_income_eur_m,equity_eur_m,enterprise_value_eur_m,ebitda_eur_m,ebit_eur_m,net_debt_eur_m,price_change_1y_pct
+TAL1T,Tallink Grupp,620,42,710,760,118,67,140,18
+APG1L,Apranga,160,20,97,150,29,24,-10,12
+IGN1L,Ignitis Group,1500,285,2100,2500,530,390,1000,9
+LHV1T,LHV Group,1080,140,840,1060,205,182,-20,31
+SAF1R,SAF Tehnika,88,9,42,78,13,11,-10,25
+SFG1T,Silvano Fashion Group,39,11,47,-1,14,13,-40,-3
